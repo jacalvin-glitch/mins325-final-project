@@ -1,0 +1,25 @@
+sku,name,category,quantity,unit_cost,sale_price,reorder_point
+ELC-1001,Wireless Earbuds,Electronics,42,$18.50,$49.99,15
+ELC-1002,  bluetooth speaker ,Electronics,8,$22.00,$59.99,12
+ELC-1003,USB-C Charging Cable,Electronics,135,$2.75,$12.99,40
+ELC-1004,Phone Case - Clear,Electronics,64,$3.20,$14.99,25
+ELC-1005,Laptop Stand,Electronics,6,$14.00,$39.99,10
+HOM-2001,Ceramic Coffee Mug,Home,88,$3.95,$11.99,30
+HOM-2002,Scented Candle - Vanilla,Home,14,$5.40,$18.99,20
+HOM-2003,Throw Blanket,Home,23,$12.80,$34.99,15
+HOM-2004,  stainless water bottle ,Home,51,$7.25,$24.99,20
+HOM-2005,Desk Organizer,Home,9,$6.10,$19.99,12
+APP-3001,Graphic T-Shirt,Apparel,76,$6.50,$22.99,25
+APP-3002,Baseball Cap,Apparel,31,$5.75,$19.99,15
+APP-3003,Crew Socks 3-Pack,Apparel,112,$4.10,$13.99,40
+APP-3004,Hooded Sweatshirt,Apparel,11,$16.40,$48.99,15
+SNK-4001,Protein Bar - Chocolate,Snacks,240,$0.85,$2.79,80
+SNK-4002,Trail Mix 8oz,Snacks,46,$2.10,$6.49,50
+SNK-4003,Sparkling Water 12pk,Snacks,18,$4.60,$9.99,24
+SNK-4004,Beef Jerky Original,Snacks,33,$3.95,$8.99,20
+OFF-5001,Spiral Notebook,Office,95,$1.40,$4.99,30
+OFF-5002,Gel Pen 5-Pack,Office,58,$2.25,$7.99,25
+OFF-5003,Sticky Notes 4-Pack,Office,7,$1.85,$5.49,20
+OFF-5004,Desk Lamp LED,Office,12,$11.50,$32.99,10
+elc-9999,Broken Sku Row,Electronics,10,$5.00,$10.00,5
+OFF-50X5,Another Bad Sku,Office,4,$2.00,$6.00,5
